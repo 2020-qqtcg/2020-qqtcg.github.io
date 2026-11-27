@@ -1,0 +1,48 @@
+profile:
+  - label: Computer-Using Agents
+    question: How can agents reliably perceive complex desktop screens and automate real office workflows?
+    value: GUI grounding · Desktop AgentOS · Automated trajectory collection
+    works:
+      - { paper: gui360, label: "GUI-360°" }
+      - { paper: guiactor, label: GUI-Actor }
+      - { paper: ufo2, label: UFO2 }
+      - { paper: task2tutorial, label: Task-to-Tutorial }
+  - label: Multi-Turn Post-Training
+    question: How can language models learn to fix mistakes across turns without slow online rollouts?
+    value: Decoupled rollouts · Return weighting · Multi-turn self-correction
+    works:
+      - { paper: drift, label: DRIFT }
+  - label: Test-Time Adaptation
+    question: Can a model spot and prevent reasoning slips during generation before errors cascade?
+    value: Uncertainty monitoring · Hidden-state steering · Proactive reflection
+    works:
+      - { paper: srgen, label: SRGen }
+  - label: Model & Harness
+    question: What does a trained policy absorb from its agent interface, and what survives when the harness changes?
+    value: Decision geometry · Interface readout · Co-adapting models and harnesses
+    works:
+      - { paper: harness, label: Your Policy Is Secretly a Harness }
+
+experience:
+  - role: Research Assistant
+    organization: The Hong Kong University of Science and Technology (Guangzhou)
+    period: Aug 2025 — Jun 2026
+    logo: /logos/hkust-guangzhou.svg
+  - role: Research Intern
+    organization: Microsoft · DKI Group
+    period: Jan 2025 — Aug 2025
+    logo: /logos/microsoft.svg
+
+education:
+  - degree: Ph.D. in Artificial Intelligence
+    institution: The Hong Kong University of Science and Technology (Guangzhou)
+    year: 2026 — 2030 (expected)
+    logo: /logos/hkust-guangzhou.svg
+  - degree: Master's Degree in Software Engineering
+    institution: Nanjing University
+    year: 2024 — 2026
+    logo: /logos/nanjing-university.svg
+  - degree: Bachelor's Degree in Software Engineering
+    institution: Nanjing University
+    year: 2020 — 2024
+    logo: /logos/nanjing-university.svg
